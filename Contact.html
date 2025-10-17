@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Ubembe TV</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <header>
+    <h1>UBEMBE TV</h1>
+    <nav>
+      <ul>
+        <li><a href="Home.html">Mwanzo</a></li>
+        <li><a href="Habari.html">Habari</a></li>
+        <li><a href="Mbichi.html">Mbichi</a></li>
+        <li><a href="Contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content contact">
+    <h2>Wasiliana Nasi</h2>
+    <form action="send_mail.php" method="POST" class="contact-form">
+      <div class="form-group">
+        <label for="name">Jina:</label>
+        <input type="text" id="name" name="name" placeholder="Jina lako" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Barua pepe:</label>
+        <input type="email" id="email" name="email" placeholder="Email yako" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Ujumbe:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Andika ujumbe wako..." required></textarea>
+      </div>
+
+      <button type="submit">Tuma</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ubembe TV. Asante kwa kutembelea.</p>
+    <nav>
+      <ul class="footer-nav">
+        <li><a href="https://www.youtube.com/@ubembetv" target="_blank">YouTube</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100075937699572" target="_blank">Facebook</a></li>
+      </ul>
+    </nav>
+    <script src="script.js"></script>
+  </footer>
+
+</body>
+</html>

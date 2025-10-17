@@ -1,0 +1,116 @@
+/* ======== General ======== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+/* ======== Header ======== */
+header {
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  color: #ffcc00;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ffcc00;
+}
+
+/* ======== Content ======== */
+.content {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.content h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #ffcc00;
+  text-transform: uppercase;
+}
+
+/* ======== News Grid ======== */
+.Mbichi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  padding: 0 50px 100px;
+}
+
+.Mbichi-item {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Mbichi-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.Mbichi-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.Mbichi-item p {
+  padding: 15px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ======== Footer ======== */
+footer {
+  background: rgba(0, 0, 0, 0.9);
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.footer-nav {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+.footer-nav li a {
+  color: #ffcc00;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-nav li a:hover {
+  color: #fff;
+}
